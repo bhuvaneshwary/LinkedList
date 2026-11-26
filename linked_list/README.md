@@ -1,4 +1,4 @@
-#Linked List
+# Linked List
 # Singly Linked List in C with Double Pointer Implementation
 singly linked list in C using double pointers (`struct Node**`) to append nodes, print up to 10,000 elements.
 
