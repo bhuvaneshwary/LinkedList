@@ -1,0 +1,8 @@
+cat << 'EOF' > .gitignore
+*.o
+*.out
+*.pch
+ll
+test_ll
+
+EOF
